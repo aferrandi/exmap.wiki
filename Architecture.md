@@ -1,3 +1,3 @@
 Welcome to the exmap wiki!
 
-![Architecture](exmap/server/doc/architecture.png)
+![Architecture](/server/doc/architecture.png)
