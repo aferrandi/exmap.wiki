@@ -1,3 +1,3 @@
 Welcome to the exmap wiki!
 
-![Architecture](../tree/master/docs/architecture.png)
+![Architecture](https://github.com/aferrandi/exmap/tree/master/docs/architecture.png)
