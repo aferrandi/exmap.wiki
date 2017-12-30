@@ -1,3 +1,3 @@
 Welcome to the exmap wiki!
 
-![Architecture](../../blob/master/docs/architecture.png)
+![Architecture](https://github.com/aferrandi/exmap/blob/master/docs/architecture.png)
