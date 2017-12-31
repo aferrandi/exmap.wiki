@@ -1,0 +1,1 @@
+![Server Actors](https://github.com/aferrandi/exmap/blob/master/docs/server_actors.png)
