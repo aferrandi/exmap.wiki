@@ -1,0 +1,1 @@
+A function in Exmap calculates a result map from map parameters.
