@@ -1,5 +1,13 @@
-Exmap uses maps as calculation units.
+Exmap uses maps as calculation units, like spreadsheet applications use cells.
 Functions and formulas use maps as parameters and return maps.
 
+A map is an [associative array](https://en.wikipedia.org/wiki/Associative_array), which binds keys to values.
+Some example of maps, showing different properties (values) of animals (keys):
 
 ![Maps](https://github.com/aferrandi/exmap/blob/master/docs/maps.png)
+
+The maps describe the typical weight of various amimals, the number of animals in an area, the sound that they emit.
+In these cases the keys are always the same (animals) but the values are different.
+
+
+ 
