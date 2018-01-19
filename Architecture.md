@@ -2,7 +2,7 @@ Exmap is a web, client/server, single page application.
 Web clients are connected to the server through websockets. In this way changes in the views content is displayed live in the clients.
 
 All clients can:
-* display views
+* display [views](Views)
 * edit views, calculations, maps  
 
 ![Architecture](https://github.com/aferrandi/exmap/blob/master/docs/architecture.png)
