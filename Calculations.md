@@ -1,9 +1,6 @@
-Calculations are the equivalent of spreasheet applications formulas.
-Each calculation contains a formula, which acts on the maps input of the calculation to produce the calculation's output map.
-The formula is a composition of function.
-For example:
+Calculations are the equivalent of spreadsheet applications formulas.
+A calculation consists in:
+* a **formula**, e.g. _Not (Add x y)_ where x and y are references to existing maps. A formula is a composition of **functions** applied to maps.
+* a **map** which is the result of applying the formula to the input maps. 
 
-Not (Add x y)
-
-where x and y are maps and Not and Add are functions.
-An active calculations is triggered each time one of the input maps changes and produce a new output map. 
+An active calculations is triggered each time one or more of the input maps change and produces a new output map. 
