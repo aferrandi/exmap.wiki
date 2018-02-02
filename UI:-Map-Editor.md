@@ -4,11 +4,11 @@ In other words you can't edit maps coming from external sources or calculations 
 ![map editor]( https://github.com/aferrandi/exmap/blob/master/docs/map_editor.png)
 
 
-# new map
+# New Map
+
 To create a map, write the map name in the **New Map Name** text box, choose the type of its values and press the **New Map** button.
   
-
-# map editing
+# Map Editing
 
 The editor is actually a simple text box, where the map is written in the form:
 
