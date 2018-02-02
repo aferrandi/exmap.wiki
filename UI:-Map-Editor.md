@@ -5,9 +5,9 @@ In other words you can't edit maps coming from external sources or calculations 
 
 The editor is actually a simple text box, where the map is written in the form:
 
-<key1> <value1>
-<key2> <value2>
+key1 value1
+key2 value2
 ...
-<keyN> <valueN>
+keyN valueN
 
 Pressing the **To Table** button the content of the text box is moved to the table on the right.
