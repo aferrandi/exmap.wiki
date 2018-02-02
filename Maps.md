@@ -10,7 +10,7 @@ The maps describe the typical weight of various amimals, the number of animals i
 In these cases the keys are always the same (animals) but the values are different.
 
 Maps can have different origins:
-* With their content stored on the server as **files**. They can be created and edited using the map editor.
+* With their content stored on the server as **files**. They can be created and edited using the [map editor](../UI-Map-Editor).
 * Coming from **external source**s (databases, external applications).
 * **Results** of calculations.
  
