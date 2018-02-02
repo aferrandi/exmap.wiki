@@ -20,4 +20,4 @@ Maps' keys are always texts. Maps' values can be:
 * texts (**strings**)
 * boolean values (**bool**)
 
-in the examples the Sound map has string values, the other maps have int values.
+In the examples the Sound map has string values, the other maps have int values.
