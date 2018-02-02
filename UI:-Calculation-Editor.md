@@ -1,6 +1,6 @@
 An editor to create or edit calculations.
 
-https://github.com/aferrandi/exmap/blob/master/docs/calculation_editor.png
+![Calculation Editor](https://github.com/aferrandi/exmap/blob/master/docs/calculation_editor.png)
 
 # New Calculation
 
