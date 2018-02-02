@@ -6,8 +6,14 @@ In other words you can't edit maps coming from external sources or calculations 
 The editor is actually a simple text box, where the map is written in the form:
 
 key1 value1
+
 key2 value2
+
 ...
+
 keyN valueN
 
-Pressing the **To Table** button the content of the text box is moved to the table on the right.
+
+Pressing the **To Table** button the content of the text box is verified and converted to a tabular form that is displayed in the table on the right.
+Pressing the **To Text** button the content of the map is moved back to the text box, so that the editing can continue.
+Pressing the **Store** button the table is stored in the server.
