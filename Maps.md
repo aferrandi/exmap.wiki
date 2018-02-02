@@ -14,6 +14,12 @@ Maps can have different origins:
 * Coming from **external sources** (databases, external applications).
 * **Results** of calculations.
  
+Maps' keys are always texts. Maps' values can be:
+* decimal numbers (**double**)
+* integer numbers (**int**)
+* texts (**strings**)
+* boolean values (**bool**)
+
 
 
  
