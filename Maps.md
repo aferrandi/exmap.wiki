@@ -9,5 +9,11 @@ Some example of maps, showing different properties (values) of animals (keys):
 The maps describe the typical weight of various amimals, the number of animals in an area, the sound that they emit.
 In these cases the keys are always the same (animals) but the values are different.
 
+Maps can have different origins:
+* With their content stored on the server as **files**. They can be created and edited using the map editor.
+* Coming from **external source**s (databases, external applications).
+* **Results** of calculations.
+ 
+
 
  
