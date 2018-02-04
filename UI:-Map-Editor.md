@@ -12,13 +12,13 @@ To create a map, write the map name in the **New Map Name** text box, choose the
 
 The editor is actually a simple text box, where the map is written in the form:
 
-key1 value1
+`key1 value1`
 
-key2 value2
+`key2 value2`
 
-...
+`...`
 
-keyN valueN
+`keyN valueN`
 
 
 Pressing the **To Table** button the content of the text box is verified and converted to a tabular form that is displayed in the table on the right.
