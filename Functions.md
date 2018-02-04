@@ -13,4 +13,9 @@ Functions can have one (**unary**) or two (**binary**) arguments.
 
 # Operation mode
 
-Functions
+What to do with simple binary functions, when the argument maps do have partially different keys?
+* **Union** operation mode keeps all the keys of both maps, using default values for the missing values.
+* **Intersection** operation mode keeps only the values for which there are keys in both maps.
+
+ 
+
