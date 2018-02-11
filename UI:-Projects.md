@@ -1,7 +1,7 @@
 The list box on the left side shows all the available [projects](Projects).
 Clicking on one project in the list, the content of the project is displayed on the right side, with the possibility to:
-* see its [views](UI$%3A-Views)
-* edit its [maps](UI$%3A-Map-Editor)
+* see its [views](UI%3A-Views)
+* edit its [maps](UI%3A-Map-Editor)
 * edit its [calculations](UI$%3A-Calculation-Editor)
 * edit its [views](UI$%3A-View-Editor)
 
