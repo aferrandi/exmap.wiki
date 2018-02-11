@@ -1,9 +1,9 @@
 The list box on the left side shows all the available [projects](Projects).
 Clicking on one project in the list, the content of the project is displayed on the right side, with the possibility to:
-* see its [views](UI:-Views)
-* edit its [maps](UI-Map-Editor)
-* edit its [calculations](UI:-Calculation-Editor)
-* edit its [views](UI:-View-Editor)
+* see its [views](UI$%3A-Views)
+* edit its [maps](UI$%3A-Map-Editor)
+* edit its [calculations](UI$%3A-Calculation-Editor)
+* edit its [views](UI$%3A-View-Editor)
 
 ![Project GUI](https://github.com/aferrandi/exmap/blob/master/docs/projects_gui.png)
 
