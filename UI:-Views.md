@@ -1,5 +1,5 @@
 
-Shows the views created using the view editor.
+Shows the [views](Views) created using the view editor.
 
 ![Functions](https://github.com/aferrandi/exmap/blob/master/docs/views_gui.png)
 
