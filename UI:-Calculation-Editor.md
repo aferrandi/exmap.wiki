@@ -1,4 +1,4 @@
-An editor to create or edit calculations.
+An editor to create or edit [calculations](Calculations).
 
 ![Calculation Editor](https://github.com/aferrandi/exmap/blob/master/docs/calculation_editor.png)
 
@@ -15,7 +15,7 @@ You need to choose:
 
 Then you need to write the formula's text in the **Enter the formula** text box.
 
-The **maps** that the formula can contain are in the list box on the left side
+The [**maps**](Maps) that the formula can contain are in the list box on the left side
 
 The possible **functions** are in the list box on the left side.
 
