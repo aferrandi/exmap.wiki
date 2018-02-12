@@ -3,7 +3,7 @@ Web clients are connected to the server through websockets. In this way changes 
 
 All clients can:
 * display [views](Views)
-* edit views, calculations, maps  
+* edit [views](Views), [calculations](Calculations), [maps](Maps)
 
 ![Architecture](https://github.com/aferrandi/exmap/blob/master/docs/architecture.png)
 
