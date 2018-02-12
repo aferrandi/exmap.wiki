@@ -17,7 +17,7 @@ Then you need to write the formula's text in the **Enter the formula** text box.
 
 The [**maps**](Maps) that the formula can contain are in the list box on the left side
 
-The possible **functions** are in the list box on the left side.
+The possible [**functions**](Functions) are in the list box on the left side.
 
 Clicking on a map name in the list box on the left, the **map name** is copied in the text box in the cursor position.
 
