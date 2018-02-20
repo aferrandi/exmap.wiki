@@ -5,7 +5,7 @@
 [The server architecture](Server-Architecture)  
 [Maps, the data](Maps)  
 [Calculations, calculate maps from other maps](Calculations)  
-[Functions, to build calculations](Functions)  
+[Functions, the calculations building blocks](Functions)  
 [Views, to display maps](Views)  
 [Projects, containing maps, calculations and views](Projects)  
 
