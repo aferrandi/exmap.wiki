@@ -1,1 +1,22 @@
-Welcome to the exmap wiki!
+# Concepts 
+
+[Exmap structure: maps, calculations, views](Structure)  
+[The whole system architecture](Architecture)  
+[The server architecture](Server Architecture)  
+[Maps, the data](Maps)  
+[Calculations, calculate maps from other maps](Calculations)  
+[Functions, to build calculations](Functions)  
+[Views, to display maps](Views)  
+[Projects, containing maps, calculations and views](Projects)  
+
+# User interface
+
+[The web client ](UI%3A-Projects)  
+[Display views](UI%3A-Views)  
+[Create or edit maps](UI%3A-Map Editor)  
+[Create or edit calculations](UI%3A-Calculation Editor)  
+[Create or edit views](UI%3A-View Editor)  
+
+# Development
+
+[Develop new functions](DevelopmentUI%3A-how-to-add-functions)  
