@@ -19,5 +19,6 @@ Maps' keys are always texts. Maps' values can be:
 * integer numbers (**int**)
 * texts (**strings**)
 * boolean values (**bool**)
+* dates (**datetime**)
 
 In the examples the Sound map has string values, the other maps have int values.
