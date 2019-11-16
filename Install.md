@@ -1,0 +1,1 @@
+It can be installed as a docker image from https://hub.docker.com/repository/docker/aferrandi/exmap
