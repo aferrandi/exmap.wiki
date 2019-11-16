@@ -19,7 +19,7 @@
 
 # Install
 
-[Install and try the docker image]
+[Install and try the docker image](Install)
 
 # Development
 
