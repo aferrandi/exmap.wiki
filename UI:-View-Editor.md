@@ -14,6 +14,7 @@ Initially the view is composed only by one (empty) row.
 
 To add a map to the current row, click on the map name in map list on the right side.
 To add a label to the current row, write the label name on the **Label name** text box under the list.
+To remove a map or label from the view, select the items to remove with the check box of each item, then press the **Remove items** button.
 
 To add a new row, press the Add row button on the bottom.
 
