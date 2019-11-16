@@ -17,6 +17,10 @@
 [Create or edit calculations](UI%3A-Calculation-Editor)  
 [Create or edit views](UI%3A-View-Editor)  
 
+# Install
+
+[Install and try the docker image]
+
 # Development
 
 [Develop new functions](DevelopmentUI%3A-how-to-add-functions)  
