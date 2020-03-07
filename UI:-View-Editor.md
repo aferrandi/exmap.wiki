@@ -18,7 +18,7 @@ To add a label to the current row, write the label name on the **Label name** te
 
 To remove a map or label from the view, select the items to remove with the check box of each item, then press the **Remove items** button.
 
-To add a new row, press the Add row button on the bottom.
+To add a new row, press the **Add row** button on the bottom.
 
 To make a row the current row, select the **checkbox** on its right side.
 
