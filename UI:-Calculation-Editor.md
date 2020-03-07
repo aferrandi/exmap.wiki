@@ -23,7 +23,7 @@ Selecting a map name in the list box on the left and pressing **Add map** (or do
 
 Selecting a function name in the list box on the right and pressing **Add function** (or double-clicking the function name), the **function name** is copied in the text box in the cursor position, together with placeholders for its argument.
 
-
+To store the edited calculation, press the **Store Calculation** button on the bottom right.
 
 
 
