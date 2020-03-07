@@ -4,7 +4,7 @@ The purpose is to build [views](Views), which show the data you are interested i
 
 A view is built upon [maps](Maps), not single cells. Maps are columns of data, but each cell of the map has a key. For example a map describing the prices of cars, have one price-value for each car model, and as key the car model name.
 
-Keys are the way to show related values of different maps in the same rows in a view. For example a map describing the prices of cars and a map describing the max speeds of cars will have both as key the car model. When put in a view, they will show the price and max speed for an Alfa Romeo Giulietta in the same row of the view.   
+Keys are the way to show **related values of different maps in the same rows in a view**. For example a map describing the prices of cars and a map describing the max speeds of cars will have both as key the car model. When put in a view, they will show the price and max speed for an Alfa Romeo Giulietta in the same row of the view.   
 
 Maps can:
 * be stored as data in the disk (and therefore it is possible to [create them or edit them](UI%3A-Map.Editor))
