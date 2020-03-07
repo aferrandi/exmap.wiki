@@ -6,7 +6,9 @@ In other words you can't edit maps coming from external sources or calculations 
 
 # New Map
 
-To create a map, write the map name in the **New Map Name** text box, choose the type of its values and press the **New Map** button.
+To create a map press the **New Map** button. In the dialog box that is displayed:
+* write the map name in the **Name** text box
+* choose the type of its values in the **Type** selection box: Double (numeric decimal), Int (numeric integer), String (textual), Boolean (true/false), Date (date or date/time)  
   
 # Map Editing
 
