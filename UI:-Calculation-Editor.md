@@ -21,7 +21,7 @@ The possible [**functions**](Functions) are in the list box on the left side.
 
 Selecting a map name in the list box on the left and pressing **Add map** (or double-clicking the map name), the **map name** is copied in the text box in the cursor position.
 
-Functions function name in the list box on the right can be searched by name (**Search** box, only some letters of the name can be used) or by category: selecting a category only the functions with that category (math, logical...) will be displayed. Selecting the empty category shows all functions.
+Functions function name in the list box on the right can be searched by name (**Search** box, only some letters of the name can be used) or by **category**: selecting a category only the functions with that category (math, logical...) will be displayed. Selecting the empty category shows all functions.
 
 Selecting a function name in the list box on the right and pressing **Add function** (or double-clicking the function name), the **function name** is copied in the text box in the cursor position, together with placeholders for its argument.
 
