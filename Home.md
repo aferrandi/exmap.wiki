@@ -2,8 +2,12 @@ Exmap is a spreadsheet application based on [maps](Maps) (key-values), instead o
 
 The purpose is to build [views](Views), which show the data you are interested in in a tabular format (like in a spreadsheet), and dynamically change when the data they are based on change.
 
-A view is built upon [maps](Maps), not single cells. Maps are columns of data, but each cell of the map has a key. For example a map describing the prices of cars, have one price-value for each car model, and as key the model name.
+A view is built upon [maps](Maps), not single cells. Maps are columns of data, but each cell of the map has a key. For example a map describing the prices of cars, have one price-value for each car model, and as key the car model name.
 
+Maps can:
+* be stored as data in the disk (and therefore it is possible to [create them or edit them](UI%3A-Map.Editor))
+* come from a database or external source (and therefore their values can change dynamically)
+* be the result of a [calculation](Calculations), which is a function applied to other maps.
 
 # Concepts 
 
