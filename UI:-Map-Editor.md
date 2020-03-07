@@ -22,12 +22,18 @@ key2 value2
 keyN valueN
 ```
 
+where a value can be:
+* a text, if it is a string map
+* a decimal number, if it is a double map
+* an integer number, if it is a int map
+* a boolean value (true, false, True or False) if it is a boolean map
+* an ISO8601 (DD-MM-YYYYThh:mm:ss or DD-MM-YYYY) value if it is a date map 
 
 Pressing the **To Table** button the content of the text box is verified and converted to a tabular form that is displayed in the table on the right.
 
 Pressing the **To Text** button the content of the map is moved back to the text box, so that the editing can continue.
 
-Pressing the **Store** button the table is stored in the server.
+Pressing the **Store Map** button the table is stored in the server.
 
 
  
