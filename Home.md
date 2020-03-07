@@ -36,4 +36,4 @@ Maps can:
 
 # Development
 
-[Develop new functions](DevelopmentUI:%3A-how-to-add-functions)  
+[Develop new functions](Development%3A-how-to-add-functions)  
