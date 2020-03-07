@@ -24,5 +24,5 @@ To make a row the current row, select the **checkbox** on its right side.
 
 To remove a row and all of its content, select the row and press the **Remove row* button. 
 
-To store the edited view structure, press the **Store** button on the bottom right. 
+To store the edited view structure, press the **Store View** button on the bottom right. 
 
