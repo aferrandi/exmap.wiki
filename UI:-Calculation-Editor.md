@@ -10,7 +10,7 @@ The editor gets open on the right side of the page.
 # Calculation Editor
 
 You need to choose:
-* the name of the result map (the map calculated by the calculation). Initially the name of the result map is the same as the name of the calcalculation.
+* the name of the **result map** (the map calculated by the calculation). Initially the name of the result map is the same as the name of the calculation.
 * an [operation mode](Functions) (union or intersection) which applies to all functions of the calculation.
 
 Then you need to write the formula's text in the **Enter the formula** text box.
